@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Đủ Đầy · Việc nhà cứ để chúng tôi lo</title>
-<meta name="description" content="Dọn dẹp, đi chợ hộ, nấu ăn tại nhà, tổ chức tiệc và đặt tiệc nhà hàng ở Quy Nhơn. Đặt lịch trực tuyến trong vài thao tác.">
+<meta name="description" content="Dọn dẹp nhà cửa, giặt ủi và đi chợ hộ ở Quy Nhơn. Đặt lịch trực tuyến trong vài thao tác.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap">
 <link rel="stylesheet" href="dd.css">
@@ -92,23 +92,6 @@
 .need .go{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .25s,color .25s}
 .need:hover .go{background:var(--olive);color:var(--olive-ink);border-color:var(--olive)}
 
-/* combos */
-.combos{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(272px,82%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-inline:-2px}
-@media (min-width:760px){.combos{grid-auto-columns:minmax(290px,44%)}}
-@media (min-width:1180px){.combos{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible}}
-.combo{scroll-snap-align:start;display:grid;grid-template-rows:auto 1fr;position:relative}
-.combo .media{aspect-ratio:16/11}
-.combo .bd{padding:18px;display:grid;gap:12px;align-content:start}
-.combo h3{font-size:1.18rem}
-.combo .for{font-size:.82rem;color:var(--muted)}
-.combo ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.86rem}
-.combo ul li{display:flex;gap:8px;align-items:flex-start}
-.combo ul li::before{content:"";flex:none;width:16px;height:16px;margin-top:3px;border-radius:50%;background:var(--olive-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-5' fill='none' stroke='%230E6B53' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat}
-.combo .ft{display:grid;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
-.combo .q{font-size:.8rem;color:var(--muted)}
-.combo.hot{border-color:var(--clay);box-shadow:0 0 0 1px var(--clay),var(--shadow)}
-.combo .ribbon{position:absolute;right:12px;top:12px;z-index:2;background:var(--clay);color:var(--clay-ink);font-size:.72rem;font-weight:700;border-radius:999px;padding:5px 11px}
-
 /* about */
 .about{display:grid;gap:28px;align-items:center}
 @media (min-width:960px){.about{grid-template-columns:.9fr 1.1fr;gap:56px}}
@@ -131,28 +114,28 @@
   <a class="logo" href="trang-chu-mau.html" aria-label="Đủ Đầy, về trang chủ"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M6 10v9.5h12V10"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/></svg></span><span><b>Đủ Đầy</b><small>Quy Nhơn</small></span></a>
   <nav class="main" aria-label="Danh mục chính">
     <a href="trang-chu-mau.html" aria-current="page">Trang chủ</a>
-    <a href="dich-vu-tiec.html#danh-muc">Dịch vụ</a>
+    <a href="dich-vu.html#danh-muc">Dịch vụ</a>
     <a href="trang-chu-mau.html#goi">Gói dịch vụ</a>
-    <a href="dich-vu-tiec.html?dv=tiec#dat-lich">Đặt tiệc</a>
+    <a href="dich-vu-tiec.html">Đặt tiệc</a>
     <a href="trang-chu-mau.html#gioi-thieu">Giới thiệu</a>
     <a href="#lien-he">Liên hệ</a>
   </nav>
   <span class="spacer"></span>
   <button class="acc" data-login>Đăng nhập / Đăng ký</button>
-  <a class="btn cta" href="dich-vu-tiec.html#dat-lich">Đặt dịch vụ ngay</a>
-  <a class="btn sm cta-m" href="dich-vu-tiec.html#dat-lich">Đặt ngay</a>
+  <a class="btn cta" href="dich-vu.html#dat-lich">Đặt dịch vụ ngay</a>
+  <a class="btn sm cta-m" href="dich-vu.html#dat-lich">Đặt ngay</a>
   <button class="burger" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
 </div></header>
 
 <div class="drawer" id="drawer"><div class="scrim"></div><nav class="panel" aria-label="Menu điện thoại">
   <button class="close" aria-label="Đóng menu">×</button>
   <a href="trang-chu-mau.html">Trang chủ</a>
-  <a href="dich-vu-tiec.html#danh-muc">Dịch vụ</a>
+  <a href="dich-vu.html#danh-muc">Dịch vụ</a>
   <a href="trang-chu-mau.html#goi">Gói dịch vụ</a>
-  <a href="dich-vu-tiec.html?dv=tiec#dat-lich">Đặt tiệc</a>
+  <a href="dich-vu-tiec.html">Đặt tiệc</a>
   <a href="trang-chu-mau.html#gioi-thieu">Giới thiệu</a>
   <a href="#lien-he">Liên hệ</a>
-  <a class="btn block" href="dich-vu-tiec.html#dat-lich">Đặt dịch vụ ngay</a>
+  <a class="btn block" href="dich-vu.html#dat-lich">Đặt dịch vụ ngay</a>
   <button class="btn ghost block" data-login>Đăng nhập / Đăng ký</button>
 </nav></div>
 
@@ -160,12 +143,12 @@
 <!-- HERO -->
 <section class="hero"><span class="dots" aria-hidden="true"></span><div class="wrap">
   <div class="copy rv">
-    <span class="eyebrow">Dọn dẹp · Đi chợ · Nấu ăn · Tiệc</span>
+    <span class="eyebrow">Dọn dẹp · Giặt ủi · Đi chợ hộ</span>
     <h1>Tan làm rồi, <span class="hl">việc nhà</span> cứ để <em>chúng tôi lo!</em></h1>
-    <p class="lead">Từ dọn dẹp, đi chợ, nấu ăn đến chuẩn bị những buổi tiệc đặc biệt. Chỉ cần đặt lịch trực tuyến, mọi thứ đã có người hỗ trợ.</p>
+    <p class="lead">Về nhà là thấy sạch, tủ lạnh lúc nào cũng đầy. Chỉ cần đặt lịch trực tuyến, có người dọn dẹp và đi chợ thay bạn.</p>
     <div class="acts">
       <a class="btn olive" href="#dich-vu">Khám phá dịch vụ</a>
-      <a class="btn" href="dich-vu-tiec.html#dat-lich">Đặt dịch vụ ngay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn" href="dich-vu.html#dat-lich">Đặt dịch vụ ngay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <form class="area" id="areaForm">
       <label for="ward">Kiểm tra khu vực phục vụ</label>
@@ -192,14 +175,14 @@
   <div class="visual rv">
     <svg class="spark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4l5 21 21 7-21 5-5 23-5-23-21-5 21-7z" fill="currentColor"/></svg>
     <div class="big"><img src="anh/hero-nha-sach.jpg" alt="Phòng khách sáng sủa, gọn gàng với sofa và cửa sổ lớn" fetchpriority="high"></div>
-    <div class="float meal"><img src="anh/hero-mam-com.jpg" alt="Mâm cơm Việt nhiều món"><p>Bữa tối sau giờ làm<small>Đi chợ + nấu ăn tại nhà</small></p></div>
+    <div class="float meal"><img src="anh/rau-cu.jpg" alt="Rau củ tươi trong giỏ"><p>Tủ lạnh đầy trong ngày<small>Đi chợ hộ, giao tận nhà</small></p></div>
     <div class="float pill"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span>Nhân viên đồng phục<small>Có căn cước, lý lịch</small></span></div>
   </div>
 </div></section>
 
 <!-- DẢI CAM KẾT NHANH (thông tin về nền tảng, không phải số liệu bán hàng) -->
 <div class="stats"><div class="wrap"><div class="row rv">
-  <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><span><b>5 nhóm dịch vụ</b><small>Dọn, chợ, nấu, tiệc, nhà hàng</small></span></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><span><b>2 việc tốn thời gian nhất</b><small>Dọn dẹp và đi chợ</small></span></div>
   <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></span><span><b>Đặt lịch 3 bước</b><small>Không cần đăng nhập</small></span></div>
   <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><span><b>Báo giá trước</b><small>Chốt giá rồi mới làm</small></span></div>
   <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>Nhân viên xác minh</b><small>Đồng phục, có hồ sơ</small></span></div>
@@ -208,32 +191,32 @@
 <!-- DỊCH VỤ NỔI BẬT -->
 <svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true" style="margin-top:40px"><path d="M0 56V28C240 0 480 0 720 22s480 34 720 6v28z" fill="currentColor"/></svg>
 <section class="sec tint" id="dich-vu" style="padding-top:24px"><div class="wrap">
-  <div class="sec-head row rv"><div><span class="eyebrow">Dịch vụ nổi bật</span><h2>Bốn nhóm việc, một nơi đặt lịch</h2><p>Chọn nhóm dịch vụ, xem giá tham khảo, đặt lịch ngay trên trang dịch vụ.</p></div>
-    <a class="link" href="dich-vu-tiec.html#danh-muc">Xem tất cả dịch vụ →</a></div>
+  <div class="sec-head row rv"><div><span class="eyebrow">Dịch vụ nổi bật</span><h2>Nhà sạch, tủ lạnh đầy, một nơi đặt lịch</h2><p>Chọn dịch vụ, xem giá tham khảo, đặt lịch ngay trên trang dịch vụ.</p></div>
+    <a class="link" href="dich-vu.html#danh-muc">Xem tất cả dịch vụ →</a></div>
   <div class="svc-grid">
     <article class="card lift svc rv">
       <div class="media"><img loading="lazy" src="anh/don-dep-nha.jpg" alt="Nhân viên lau sàn phòng khách"><span class="badge">Còn lịch trong ngày</span></div>
       <div class="bd"><h3>Dọn dẹp nhà cửa</h3><p class="d">Về nhà là thấy sạch. Đội dọn theo giờ, tổng vệ sinh hoặc định kỳ hằng tuần.</p>
-        <ul><li>Theo giờ</li><li>Tổng vệ sinh</li><li>Định kỳ</li><li>Giặt ủi</li><li>Trước, sau tiệc</li></ul>
-        <div class="ft"><span class="price">Tham khảo<b>từ 240.000đ/ca 3 giờ</b></span><a class="btn sm" href="dich-vu-tiec.html?dv=don#dat-lich">Đặt dịch vụ</a></div></div>
+        <ul><li>Theo giờ</li><li>Tổng vệ sinh</li><li>Định kỳ</li><li>Trước, sau tiệc</li></ul>
+        <div class="ft"><span class="price">Tham khảo<b>từ 240.000đ/ca 3 giờ</b></span><a class="btn sm" href="dich-vu.html?dv=don#dat-lich">Đặt dịch vụ</a></div></div>
+    </article>
+    <article class="card lift svc rv">
+      <div class="media"><img loading="lazy" src="anh/giat-ui.jpg" alt="Chồng áo sơ mi đã gấp gọn"><span class="badge">Làm tại nhà</span></div>
+      <div class="bd"><h3>Giặt giũ, ủi đồ</h3><p class="d">Giặt, phơi, ủi và gấp gọn quần áo ngay tại nhà. Gộp chung được với ca dọn.</p>
+        <ul><li>Phân loại đồ</li><li>Ủi phẳng</li><li>Gấp, cất tủ</li></ul>
+        <div class="ft"><span class="price">Giá<b>báo theo khối lượng đồ</b></span><a class="btn sm" href="dich-vu.html?sv=giat-ui#dat-lich">Đặt dịch vụ</a></div></div>
     </article>
     <article class="card lift svc rv">
       <div class="media"><img loading="lazy" src="anh/di-cho-ho.jpg" alt="Tiểu thương bán cá ở sạp chợ"><span class="badge">Giao tận nhà</span></div>
-      <div class="bd"><h3>Đi chợ hộ</h3><p class="d">Gửi danh sách hoặc chọn combo. Người đi chợ gửi ảnh hàng thật trước khi mua.</p>
-        <ul><li>Theo danh sách</li><li>Thịt, cá, hải sản</li><li>Combo bữa cơm</li><li>Đồ thiết yếu</li></ul>
-        <div class="ft"><span class="price">Phí dịch vụ<b>từ 25.000đ/đơn</b></span><a class="btn sm" href="dich-vu-tiec.html?dv=cho#dat-lich">Đặt dịch vụ</a></div></div>
+      <div class="bd"><h3>Đi chợ hộ</h3><p class="d">Gửi danh sách cần mua. Người đi chợ gửi ảnh hàng thật và giá trước khi mua.</p>
+        <ul><li>Theo danh sách</li><li>Thịt, cá, hải sản</li><li>Đồ thiết yếu</li></ul>
+        <div class="ft"><span class="price">Phí dịch vụ<b>từ 25.000đ/đơn</b></span><a class="btn sm" href="dich-vu.html?dv=cho#dat-lich">Đặt dịch vụ</a></div></div>
     </article>
     <article class="card lift svc rv">
-      <div class="media"><img loading="lazy" src="anh/nau-an.jpg" alt="Người nấu ăn khuấy nồi trong bếp gia đình"><span class="badge">Theo bữa hoặc theo tuần</span></div>
-      <div class="bd"><h3>Nấu ăn tại nhà</h3><p class="d">Người nấu đến tận bếp nhà mình, nấu cơm gia đình hoặc chuẩn bị bữa ăn cả tuần.</p>
-        <ul><li>Cơm gia đình</li><li>Bữa ăn theo tuần</li><li>Đi chợ + nấu</li><li>Nấu tiệc</li></ul>
-        <div class="ft"><span class="price">Giá<b>báo theo thực đơn</b></span><a class="btn sm" href="dich-vu-tiec.html?dv=nau#dat-lich">Đặt dịch vụ</a></div></div>
-    </article>
-    <article class="card lift svc rv">
-      <div class="media"><img loading="lazy" src="anh/dat-tiec.jpg" alt="Bàn tiệc bày sẵn món và ly"><span class="badge">Tại nhà · Nhà hàng</span></div>
-      <div class="bd"><h3>Tiệc và sự kiện</h3><p class="d">Mâm cỗ giỗ, sinh nhật, họp mặt. Đặt tiệc tại nhà hoặc tại nhà hàng, có đội phục vụ.</p>
-        <ul><li>Cỗ giỗ</li><li>Sinh nhật</li><li>Họp mặt</li><li>Đầu bếp, phục vụ</li><li>Nhà hàng</li></ul>
-        <div class="ft"><span class="price">Thực đơn<b>từ 150.000đ/khách</b></span><a class="btn sm" href="dich-vu-tiec.html?dv=tiec#dat-lich">Đặt dịch vụ</a></div></div>
+      <div class="media"><img loading="lazy" src="anh/combo-com-nha.jpg" alt="Thực phẩm tươi chia sẵn theo combo"><span class="badge">Định lượng sẵn</span></div>
+      <div class="bd"><h3>Combo thực phẩm</h3><p class="d">Combo cơm nhà, lẩu hải sản, BBQ, đồ sơ chế sẵn. Chọn theo số người, số ngày.</p>
+        <ul><li>Cơm nhà</li><li>Lẩu hải sản</li><li>BBQ</li><li>Sơ chế sẵn</li></ul>
+        <div class="ft"><span class="price">Giá<b>tạm tính theo combo</b></span><a class="btn sm" href="dich-vu.html?sv=combo#dat-lich">Đặt dịch vụ</a></div></div>
     </article>
   </div>
 </div></section>
@@ -242,19 +225,19 @@
 <section class="sec" id="nhu-cau"><div class="wrap">
   <div class="sec-head rv"><span class="eyebrow">Giải pháp theo nhu cầu</span><h2>Hôm nay bạn đang cần gì?</h2><p>Bấm vào tình huống giống mình nhất, form đặt lịch sẽ chọn sẵn dịch vụ phù hợp.</p></div>
   <div class="needs">
-    <a class="need rv" href="dich-vu-tiec.html?dv=don#dat-lich"><img class="ph" loading="lazy" src="anh/thu-gian.jpg" alt=""><span><q>Tan làm mệt quá, cần người dọn nhà.</q><small>Dọn nhà theo giờ</small></span><span class="go">→</span></a>
-    <a class="need rv" href="dich-vu-tiec.html?dv=cho#dat-lich"><img class="ph" loading="lazy" src="anh/rau-cu.jpg" alt=""><span><q>Tủ lạnh hết đồ, cần người đi chợ.</q><small>Đi chợ hộ</small></span><span class="go">→</span></a>
-    <a class="need rv" href="dich-vu-tiec.html?dv=nau#dat-lich"><img class="ph" loading="lazy" src="anh/com-viet.jpg" alt=""><span><q>Muốn có bữa cơm ngon mà không cần nấu.</q><small>Nấu ăn tại nhà</small></span><span class="go">→</span></a>
-    <a class="need rv" href="dich-vu-tiec.html?dv=tiec&amp;dip=gio#dat-lich"><img class="ph" loading="lazy" src="anh/mam-co.jpg" alt=""><span><q>Sắp đến ngày giỗ, cần người chuẩn bị mâm cỗ.</q><small>Đặt mâm cỗ giỗ</small></span><span class="go">→</span></a>
-    <a class="need rv" href="dich-vu-tiec.html?dv=tiec#dat-lich"><img class="ph" loading="lazy" src="anh/hop-mat.jpg" alt=""><span><q>Cuối tuần muốn tổ chức tiệc tại nhà.</q><small>Tiệc tại nhà</small></span><span class="go">→</span></a>
-    <a class="need rv" href="dich-vu-tiec.html?dv=nhahang#dat-lich"><img class="ph" loading="lazy" src="anh/nha-hang-sanh.jpg" alt=""><span><q>Muốn đặt tiệc tại nhà hàng.</q><small>Đặt tiệc nhà hàng</small></span><span class="go">→</span></a>
+    <a class="need rv" href="dich-vu.html?dv=don#dat-lich"><img class="ph" loading="lazy" src="anh/thu-gian.jpg" alt=""><span><q>Tan làm mệt quá, cần người dọn nhà.</q><small>Dọn nhà theo giờ</small></span><span class="go">→</span></a>
+    <a class="need rv" href="dich-vu.html?dv=cho#dat-lich"><img class="ph" loading="lazy" src="anh/combo-ban-ron.jpg" alt=""><span><q>Tủ lạnh hết đồ, cần người đi chợ.</q><small>Đi chợ hộ</small></span><span class="go">→</span></a>
+    <a class="need rv" href="dich-vu.html?sv=tong-ve-sinh#dat-lich"><img class="ph" loading="lazy" src="anh/lau-ban.jpg" alt=""><span><q>Lâu rồi chưa dọn kỹ, muốn tổng vệ sinh cả nhà.</q><small>Tổng vệ sinh</small></span><span class="go">→</span></a>
+    <a class="need rv" href="dich-vu.html?sv=don-tiec#dat-lich"><img class="ph" loading="lazy" src="anh/rua-chen.jpg" alt=""><span><q>Nhà sắp có khách, cần dọn trước và sau.</q><small>Dọn trước, sau tiệc</small></span><span class="go">→</span></a>
+    <a class="need rv" href="dich-vu.html?sv=thiet-yeu#dat-lich"><img class="ph" loading="lazy" src="anh/do-thiet-yeu.jpg" alt=""><span><q>Hết gạo, dầu ăn, gia vị mà không rảnh đi mua.</q><small>Mua đồ thiết yếu</small></span><span class="go">→</span></a>
+    <a class="need rv" href="dich-vu.html?sv=combo#dat-lich"><img class="ph" loading="lazy" src="anh/combo-lau-hai-san.jpg" alt=""><span><q>Cuối tuần muốn ăn lẩu ở nhà, cần đồ tươi.</q><small>Combo thực phẩm</small></span><span class="go">→</span></a>
   </div>
 </div></section>
 
 <!-- COMBO DỊCH VỤ -->
 <section class="sec tint" id="goi"><div class="wrap">
-  <div class="sec-head row rv"><div><span class="eyebrow">Gói dịch vụ</span><h2>Combo gộp sẵn, đặt một lần là xong</h2><p>Mỗi gói kết hợp nhiều dịch vụ. Giá báo theo diện tích nhà, số người và thực đơn, gửi qua Zalo trước khi làm.</p></div></div>
-  <div class="combos" id="combos"></div>
+  <div class="sec-head row rv"><div><span class="eyebrow">Gói dịch vụ</span><h2>Combo gộp sẵn, đặt một lần là xong</h2><p>Mỗi gói chọn sẵn dịch vụ và combo. Giá dọn nhà báo theo diện tích; combo thực phẩm có giá tạm tính trong form, chốt sau khi gửi ảnh hàng thật.</p></div></div>
+  <div class="combos four" id="combos"></div>
 </div></section>
 
 <!-- QUY TRÌNH -->
@@ -271,12 +254,12 @@
 <!-- GIỚI THIỆU + LÝ DO -->
 <section class="sec tint" id="gioi-thieu"><div class="wrap" style="display:grid;gap:48px">
   <div class="about">
-    <div class="card media rv"><img loading="lazy" src="anh/giat-ui.jpg" alt="Chồng áo sơ mi đã gấp gọn"></div>
+    <div class="card media rv"><img loading="lazy" src="anh/com-viet.jpg" alt="Bữa cơm gia đình Việt"></div>
     <div class="rv" style="display:grid;gap:18px">
       <span class="eyebrow">Về Đủ Đầy</span>
       <blockquote>“Bạn cứ tận hưởng cuộc sống, mọi việc nhà đã có chúng tôi lo.”</blockquote>
-      <p class="muted">Đủ Đầy dành cho người đi làm bận rộn, gia đình trẻ và người sống một mình. Cả ngày đã làm việc, về nhà chỉ nên nghỉ ngơi. Dọn dẹp, đi chợ, nấu ăn hay chuẩn bị một buổi tiệc, bạn chỉ cần đặt vài thao tác.</p>
-      <div><a class="btn olive" href="dich-vu-tiec.html#danh-muc">Xem các dịch vụ</a></div>
+      <p class="muted">Đủ Đầy dành cho người đi làm bận rộn, gia đình trẻ và người sống một mình. Cả ngày đã làm việc, về nhà chỉ nên nghỉ ngơi. Dọn dẹp, giặt ủi hay đi chợ, bạn chỉ cần đặt vài thao tác.</p>
+      <div><a class="btn olive" href="dich-vu.html#danh-muc">Xem các dịch vụ</a></div>
     </div>
   </div>
   <div>
@@ -299,13 +282,14 @@
   </div>
   <div class="partner rv" id="doi-tac">
     <div><span class="eyebrow">Đối tác</span><h2>Làm việc cùng Đủ Đầy</h2>
-      <div class="chips"><span class="chip">Người đi chợ hộ</span><span class="chip">Giúp việc, tạp vụ</span><span class="chip">Đầu bếp, người nấu ăn</span><span class="chip">Nhân viên phục vụ tiệc</span><span class="chip">Nhà hàng, tiểu thương</span></div></div>
+      <div class="chips"><span class="chip">Người đi chợ hộ</span><span class="chip">Giúp việc, tạp vụ</span><span class="chip">Giặt ủi</span><span class="chip">Tiểu thương chợ</span></div></div>
     <button class="btn olive" data-toast="Bản mẫu: form đăng ký đối tác sẽ có ở trang riêng.">Đăng ký đối tác</button>
   </div>
   <div class="band rv">
     <div style="display:grid;gap:10px;position:relative;z-index:1"><h2>Tối nay về nhà, để việc nhà cho chúng tôi.</h2><p>Đặt lịch trong vài thao tác, điều phối viên xác nhận và báo giá trước khi làm.</p></div>
-    <div class="acts" style="position:relative;z-index:1"><a class="btn" href="dich-vu-tiec.html#dat-lich">Đặt dịch vụ ngay</a><a class="btn light" href="dich-vu-tiec.html#danh-muc">Xem bảng dịch vụ</a></div>
+    <div class="acts" style="position:relative;z-index:1"><a class="btn" href="dich-vu.html#dat-lich">Đặt dịch vụ ngay</a><a class="btn light" href="dich-vu.html#danh-muc">Xem bảng dịch vụ</a></div>
   </div>
+  <a class="xsite rv" href="dich-vu-tiec.html"><img loading="lazy" src="anh/mam-co.jpg" alt=""><span><small>Đủ Đầy Tiệc</small><b>Cần người nấu ăn, đặt mâm cỗ giỗ hay tiệc nhà hàng?</b><span>Sang trang Đủ Đầy Tiệc để xem thực đơn và đặt lịch.</span></span><span class="go">→</span></a>
 </div></section>
 </main>
 
@@ -316,7 +300,7 @@
       <p class="quote">Bạn cứ tận hưởng cuộc sống, mọi việc nhà đã có chúng tôi lo.</p>
     </div>
     <div><h4>Dịch vụ</h4><ul>
-      <li><a href="dich-vu-tiec.html?dv=don#dat-lich">Dọn dẹp nhà cửa</a></li><li><a href="dich-vu-tiec.html?dv=cho#dat-lich">Đi chợ hộ</a></li><li><a href="dich-vu-tiec.html?dv=nau#dat-lich">Nấu ăn tại nhà</a></li><li><a href="dich-vu-tiec.html?dv=tiec#dat-lich">Tiệc tại nhà</a></li><li><a href="dich-vu-tiec.html?dv=nhahang#dat-lich">Đặt tiệc nhà hàng</a></li></ul></div>
+      <li><a href="dich-vu.html?dv=don#dat-lich">Dọn dẹp nhà cửa</a></li><li><a href="dich-vu.html?sv=giat-ui#dat-lich">Giặt ủi</a></li><li><a href="dich-vu.html?dv=cho#dat-lich">Đi chợ hộ</a></li><li><a href="dich-vu-tiec.html">Nấu ăn, đặt tiệc → Đủ Đầy Tiệc</a></li></ul></div>
     <div><h4>Đủ Đầy</h4><ul>
       <li><a href="trang-chu-mau.html#gioi-thieu">Giới thiệu</a></li><li><a href="trang-chu-mau.html#goi">Gói dịch vụ</a></li><li><a href="trang-chu-mau.html#quy-trinh">Quy trình đặt</a></li><li><a href="trang-chu-mau.html#doi-tac">Đối tác</a></li></ul></div>
     <div><h4>Liên hệ</h4><ul>
@@ -333,9 +317,9 @@
 
 <nav class="tabbar" aria-label="Điều hướng nhanh">
   <a class="on" href="trang-chu-mau.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Trang chủ</a>
-  <a href="dich-vu-tiec.html#danh-muc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Dịch vụ</a>
-  <a class="main-t" href="dich-vu-tiec.html#dat-lich"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>Đặt lịch</a>
-  <a href="dich-vu-tiec.html?dv=tiec#dat-lich"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 21l3-11 6 6z"/><path d="M14 4v2M18 8h2M17 5l1.5-1.5"/></svg>Đặt tiệc</a>
+  <a href="dich-vu.html#danh-muc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Dịch vụ</a>
+  <a class="main-t" href="dich-vu.html#dat-lich"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>Đặt lịch</a>
+  <a href="dich-vu-tiec.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 21l3-11 6 6z"/><path d="M14 4v2M18 8h2M17 5l1.5-1.5"/></svg>Đặt tiệc</a>
   <button data-login><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Tài khoản</button>
 </nav>
 
@@ -345,18 +329,17 @@
 const areas={qn:'Phục vụ trong ngày · đi chợ giao trong khoảng 2 giờ',qnb:'Phục vụ trong ngày · đi chợ giao trong khoảng 2 giờ',qnn:'Phục vụ trong ngày · đi chợ giao trong 2–3 giờ',qnd:'Phục vụ trong ngày · đi chợ giao trong khoảng 2 giờ',qnt:'Phục vụ trong ngày · đi chợ giao trong khoảng 3 giờ',nl:'Phục vụ villa, homestay · đặt trước 24 giờ',khac:'Chưa phục vụ khu này. Nhắn Zalo để được báo khi mở.'};
 $('#areaForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#ward').value,m=$('#areaMsg');m.textContent=areas[v]+' (dữ liệu mẫu)';m.className='area-msg'+(v==='khac'?'':' ok')});
 
-/* combo dịch vụ: mỗi gói mở form đặt lịch với dịch vụ đã chọn sẵn. Giá: báo theo yêu cầu, không đặt giá giả. */
+/* combo dịch vụ: mỗi gói mở form đặt lịch với dịch vụ (và combo thực phẩm) chọn sẵn. Không đặt giá giả. */
 const packs=[
- {id:'nha-sach',dv:'don',name:'Combo Nhà sạch',img:'hut-bui.jpg',for:'Cho người không có thời gian dọn dẹp',items:['Dọn nhà định kỳ mỗi tuần','Giặt và ủi quần áo','Lau kính, vệ sinh bếp, nhà tắm']},
- {id:'cho-nau',dv:'nau',name:'Combo Đi chợ và nấu ăn',img:'thai-rau.jpg',for:'Cho gia đình trẻ, bữa cơm đủ chất',items:['Đi chợ theo thực đơn tuần','Nấu tại bếp nhà mình','Dọn bếp sau khi nấu']},
- {id:'bua-toi',dv:'nau',name:'Combo Bữa tối sau giờ làm',img:'gia-dinh-2.jpg',for:'Cho người hay tăng ca, sống một mình',items:['Đi chợ hộ trong ngày','Nấu bữa tối, dọn sẵn lên bàn','Rửa chén, lau bếp'],hot:true},
- {id:'tiec-gd',dv:'tiec',name:'Combo Tiệc gia đình',img:'tiec-chung.jpg',for:'Sinh nhật, giỗ, họp mặt nhỏ',items:['Thực đơn mâm cỗ theo dịp','Nhân viên phục vụ bàn','Dọn dẹp, rửa chén sau tiệc']},
- {id:'tron-goi',dv:'tiec',name:'Combo Tiệc trọn gói',img:'phuc-vu-ban.jpg',for:'Tiệc đông khách, không phải động tay',items:['Dọn nhà trước tiệc','Đầu bếp hoặc thực đơn nhà hàng','Phục vụ, trưởng ca, dọn sau tiệc']}
+ {id:'nha-sach',dv:'don',name:'Combo Nhà sạch mỗi tuần',img:'hut-bui.jpg',for:'Cho người không có thời gian dọn dẹp',items:['Dọn nhà định kỳ, cùng một người','Lịch cố định, đổi lịch khi cần','Có người dự phòng'],hot:true},
+ {id:'tu-lanh-day',dv:'cho',name:'Combo Tủ lạnh đầy cả tuần',img:'thai-rau.jpg',for:'Cho người hay tăng ca, sống một mình',items:['Thịt cá ướp sẵn, chia hộp','Rau nhặt, rửa sạch','Đủ dùng 7 ngày']},
+ {id:'com-nha',dv:'cho',name:'Combo Bữa cơm nhà 3 ngày',img:'hero-mam-com.jpg',for:'Cho gia đình trẻ, bữa cơm đủ chất',items:['Thịt, cá, tôm, rau củ','Định lượng theo số người','Gửi ảnh hàng thật trước khi mua']},
+ {id:'bbq',dv:'cho',name:'Combo BBQ cuối tuần',img:'combo-bbq.jpg',for:'Cho buổi nướng sân nhà, họp mặt nhỏ',items:['Bò, sườn, tôm mực ướp sẵn','Sốt chấm, than, giấy bạc','Giao trước giờ nướng']}
 ];
 $('#combos').innerHTML=packs.map(p=>`<article class="card lift combo rv${p.hot?' hot':''}">${p.hot?'<span class="ribbon">Được chọn nhiều</span>':''}
   <div class="media"><img loading="lazy" src="anh/${p.img}" alt=""></div>
   <div class="bd"><h3>${p.name}</h3><p class="for">${p.for}</p><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul>
-  <div class="ft"><span class="q">Giá: báo theo nhà và số người, gửi trước khi làm</span><a class="btn ${p.hot?'':'olive '}block" href="dich-vu-tiec.html?dv=${p.dv}&goi=${p.id}#dat-lich">Chọn gói này</a></div></div></article>`).join('');
+  <div class="ft"><span class="q">${p.dv==='don'?'Giá: báo theo diện tích nhà, gửi trước khi làm':'Giá: tạm tính trong form, chốt theo hoá đơn'}</span><a class="btn ${p.hot?'':'olive '}block" href="dich-vu.html?dv=${p.dv}&goi=${p.id}#dat-lich">Chọn gói này</a></div></div></article>`).join('');
 </script>
 <script>/* chạy lại hiệu ứng cho thẻ combo vừa render */ $$('#combos .rv').forEach(e=>e.classList.add('in'))</script>
 </body>

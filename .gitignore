@@ -1,9 +1,10 @@
-# Chỉ đưa lên GitHub (WEB-DD) các file của trang chủ công khai
-# Trang dịch vụ / đặt lịch dich-vu-tiec.html nằm ở repo WEB-DT
+# Chỉ đưa lên GitHub (WEB-DD) các file của trang Đủ Đầy việc nhà (dọn dẹp, đi chợ)
+# Trang tiệc dich-vu-tiec.html nằm ở repo WEB-DT
 *
 !.gitignore
 !index.html
 !trang-chu-mau.html
+!dich-vu.html
 !dd.css
 !dd.js
 !anh/
