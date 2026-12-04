@@ -1,0 +1,8 @@
+# Chỉ đưa lên GitHub các file của trang web công khai
+*
+!.gitignore
+!index.html
+!trang-chu-mau.html
+!dich-vu-tiec.html
+!anh/
+!anh/*.jpg
