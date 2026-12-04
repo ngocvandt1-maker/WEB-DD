@@ -82,7 +82,7 @@ section.block{padding-block:40px}
 
 /* services */
 .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media (min-width:900px){.svc-grid{grid-template-columns:repeat(4,1fr);gap:16px}}
+@media (min-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr);gap:16px}.svc .pic{aspect-ratio:16/9}}
 .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;grid-template-rows:auto 1fr;text-decoration:none}
 .svc .pic{aspect-ratio:4/3;max-width:100%;display:grid;place-items:center;position:relative}
 .svc .pic svg{width:56%;height:auto}
@@ -183,7 +183,7 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
 <header class="top"><div class="wrap">
   <a class="logo" href="#top"><b>Đủ Đầy</b><small>Quy Nhơn</small></a>
   <nav class="main" aria-label="Danh mục chính">
-    <a href="#dich-vu">Dịch vụ</a><a href="#combo">Combo đi chợ</a><a href="dich-vu-tiec.html">Tiệc &amp; nhân sự tiệc</a><a href="#doi-tac">Đối tác</a>
+    <a href="#dich-vu">Dịch vụ</a><a href="#combo">Combo đi chợ</a><a href="#doi-tac">Đối tác</a>
   </nav>
   <span class="spacer"></span>
   <button class="cart" id="cartBtn" aria-label="Giỏ hàng"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg><span id="cartCount">0</span></button>
@@ -193,9 +193,9 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
 <!-- HERO -->
 <section class="hero"><div class="wrap">
   <div style="display:grid;gap:18px">
-    <span class="eyebrow" style="color:var(--on-lagoon);opacity:.75">Đi chợ · Dọn nhà · Nhân sự tiệc · Đặt tiệc</span>
-    <h1>Nhà đủ đầy,<br>tiệc <em>tươm tất</em>.</h1>
-    <p class="sub">Một chỗ đặt hết việc nhà và việc tiệc ở Quy Nhơn: người đi chợ cảng cá lúc 5 giờ sáng, đội rửa chén cho 40 mâm cưới, thực đơn thôi nôi giao tận nhà.</p>
+    <span class="eyebrow" style="color:var(--on-lagoon);opacity:.75">Đi chợ hộ · Dọn dẹp nhà</span>
+    <h1>Nhà đủ đầy,<br>bếp <em>đủ món</em>.</h1>
+    <p class="sub">Một chỗ đặt việc nhà ở Quy Nhơn: người đi chợ cảng cá lúc 5 giờ sáng, combo sơ chế sẵn cho nhà bận rộn, đội dọn nhà theo giờ.</p>
     <form class="area" id="areaForm">
       <label for="ward">Chị ở khu nào? Em kiểm tra giờ phục vụ</label>
       <div class="row">
@@ -212,7 +212,7 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
       </div>
       <p class="area-msg" id="areaMsg" aria-live="polite">Chọn khu vực để xem thời gian giao và nhân viên gần nhất.</p>
     </form>
-    <div class="promise"><span>Nhân viên mặc đồng phục, có hồ sơ</span><span>Cọc tiệc giữ tới khi xong việc</span><span>Zalo trả lời trong 15 phút</span></div>
+    <div class="promise"><span>Nhân viên mặc đồng phục, có hồ sơ</span><span>Xem ảnh hàng trước khi mua</span><span>Zalo trả lời trong 15 phút</span></div>
   </div>
   <div class="tray">
     <img src="anh/hero-mam-com.jpg" alt="Mâm cơm Việt nhiều món bày trên bàn gỗ">
@@ -221,16 +221,12 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
 
 <!-- SERVICES -->
 <section class="block" id="dich-vu"><div class="wrap">
-  <div class="head"><h2>Chị cần gì hôm nay?</h2><p>Bốn nhóm dịch vụ, một tài khoản, một lần thanh toán.</p></div>
+  <div class="head"><h2>Chị cần gì hôm nay?</h2><p>Hai nhóm dịch vụ, một tài khoản, một lần thanh toán.</p></div>
   <div class="svc-grid">
     <a class="svc" href="#combo"><div class="pic c1"><img class="photo" loading="lazy" src="anh/di-cho-ho.jpg" alt="Tiểu thương bán cá ở sạp chợ"><span class="eta">Giao trong 2 giờ</span></div>
       <div class="bd"><h3>Đi chợ hộ</h3><p class="d">Thịt, cá, tôm cua, rau củ theo danh sách hoặc combo có sẵn</p><p class="p">Phí <b>từ 25.000đ</b>/đơn</p></div></a>
-    <a class="svc" href="dich-vu-tiec.html#nhan-su"><div class="pic c2"><img class="photo" loading="lazy" src="anh/rua-chen.jpg" alt="Nhân viên đeo găng rửa chén ở bồn inox"><span class="eta">Đặt trước 24 giờ</span></div>
-      <div class="bd"><h3>Rửa chén &amp; phục vụ tiệc</h3><p class="d">Đội rửa chén, phục vụ bàn, dọn sau tiệc cưới, tiệc nhà</p><p class="p"><b>từ 90.000đ</b>/người/giờ</p></div></a>
     <a class="svc" href="#dich-vu"><div class="pic c3"><img class="photo" loading="lazy" src="anh/don-dep-nha.jpg" alt="Nhân viên lau sàn phòng khách sáng sủa"><span class="eta">Còn lịch chiều nay</span></div>
       <div class="bd"><h3>Dọn dẹp nhà</h3><p class="d">Theo giờ, tổng vệ sinh, định kỳ, dọn sau xây dựng, chuyển nhà</p><p class="p"><b>từ 240.000đ</b>/ca 3 giờ</p></div></a>
-    <a class="svc" href="dich-vu-tiec.html#dat-tiec"><div class="pic c4"><img class="photo" loading="lazy" src="anh/dat-tiec.jpg" alt="Bàn tiệc bày sẵn món và ly"><span class="eta">Báo giá trong 20 phút</span></div>
-      <div class="bd"><h3>Đặt tiệc</h3><p class="d">Thôi nôi, đầy tháng, sinh nhật, giỗ, công ty, tại nhà hoặc nhà hàng</p><p class="p"><b>từ 150.000đ</b>/khách</p></div></a>
   </div>
 </div></section>
 
@@ -246,24 +242,11 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
   <div class="rail" id="rail"></div>
 </div></section>
 
-<!-- TIỆC: chi tiết ở trang dich-vu-tiec.html -->
-<section class="block" id="tiec" style="padding-top:8px"><div class="wrap">
-  <div class="calc">
-    <div style="display:grid;gap:14px;align-content:start">
-      <span class="eyebrow" style="color:var(--on-lagoon);opacity:.7">Đặt tiệc · Nhân sự tiệc</span>
-      <h2>Thực đơn, đội phục vụ, một báo giá</h2>
-      <p class="muted">Chọn dịp (thôi nôi, đầy tháng, giỗ, sinh nhật, công ty), kéo số mâm, em tính luôn đội rửa chén và phục vụ bàn. Tiệc tại nhà, tại Đồng Gia Viên hoặc đầu bếp đến nhà.</p>
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="dich-vu-tiec.html#dat-tiec">Xem thực đơn tiệc</a><a class="btn line" style="color:var(--on-lagoon);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)" href="dich-vu-tiec.html#nhan-su">Tính đội phục vụ</a></div>
-    </div>
-    <a href="dich-vu-tiec.html" style="position:relative;display:block;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden"><img class="photo" loading="lazy" src="anh/dat-tiec.jpg" alt="Bàn tiệc bày sẵn món và ly"></a>
-  </div>
-</div></section>
-
 <!-- HOW -->
 <section class="block" style="padding-top:8px"><div class="wrap">
   <div class="head"><h2>Đặt một lần, yên tâm cả ngày</h2></div>
   <div class="steps">
-    <div class="step"><span class="n">1</span><div><h3>Chọn dịch vụ, xem giá ngay</h3><p>Không cần đăng nhập để xem giá. Báo giá tự động theo số người, số mâm, diện tích.</p></div></div>
+    <div class="step"><span class="n">1</span><div><h3>Chọn dịch vụ, xem giá ngay</h3><p>Không cần đăng nhập để xem giá. Báo giá tự động theo số người, số ngày, diện tích.</p></div></div>
     <div class="step"><span class="n">2</span><div><h3>Xác nhận qua Zalo</h3><p>Nhập số điện thoại, nhận mã. Nhân viên điều phối gọi lại nếu cần hỏi thêm.</p></div></div>
     <div class="step"><span class="n">3</span><div><h3>Theo dõi và đánh giá</h3><p>Xem ảnh hàng ở chợ trước khi mua, biết ai đến làm, chấm điểm sau khi xong.</p></div></div>
   </div>
@@ -272,8 +255,8 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
 <section class="block" style="padding-top:8px"><div class="wrap" style="display:grid;gap:18px">
   <div class="promises">
     <div><b>Đồng phục &amp; hồ sơ</b><span>Nhân viên do nền tảng tuyển, đào tạo, có căn cước và lý lịch.</span></div>
-    <div><b>Giữ cọc</b><span>Tiền cọc tiệc chỉ chuyển cho đối tác sau khi tiệc xong.</span></div>
-    <div><b>Có người dự phòng</b><span>Nhân viên vắng, đội dự phòng vào thay trước giờ tiệc.</span></div>
+    <div><b>Xem hàng trước</b><span>Người đi chợ gửi ảnh hàng thật, chị duyệt rồi mới mua.</span></div>
+    <div><b>Có người dự phòng</b><span>Nhân viên vắng, đội dự phòng vào thay đúng giờ hẹn.</span></div>
     <div><b>Làm lại miễn phí</b><span>Dọn chưa sạch, báo trong 24 giờ để làm lại.</span></div>
   </div>
   <div class="reviews"><b style="color:var(--ink)">Khu vực đánh giá của khách</b><span>Sẽ hiện đánh giá thật, có ảnh, sau khi mở bán. Bản mẫu không đặt đánh giá giả.</span></div>
@@ -283,7 +266,7 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
 <section class="block" id="doi-tac" style="padding-top:8px"><div class="wrap">
   <div class="partner">
     <div><span class="eyebrow">Đối tác</span><h2>Làm việc cùng Đủ Đầy</h2>
-      <div class="roles"><span class="chip">Nhân viên rửa chén, phục vụ</span><span class="chip">Giúp việc, tạp vụ</span><span class="chip">Đầu bếp</span><span class="chip">Nhà hàng</span><span class="chip">Tiểu thương chợ, ghe cá</span></div></div>
+      <div class="roles"><span class="chip">Người đi chợ hộ</span><span class="chip">Giúp việc, tạp vụ</span><span class="chip">Tiểu thương chợ, ghe cá</span></div></div>
     <button class="btn line" data-toast="Đây là bản mẫu. Form đăng ký đối tác sẽ có ở trang riêng.">Đăng ký đối tác</button>
   </div>
 </div></section>
@@ -291,7 +274,6 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
 
 <footer><div class="wrap">
   <b style="color:var(--ink)">Đủ Đầy (tên tạm)</b>
-  <span>Đối tác tiệc: Nhà hàng Đồng Gia Viên, số 1 Trần Văn Dũng, phường Quy Nhơn, tỉnh Gia Lai.</span>
   <span>Pháp nhân vận hành, hotline, chính sách: chờ chị Vân chốt.</span>
   <span>Ảnh minh hoạ: Unsplash (giấy phép Unsplash, dùng thương mại miễn phí). Thay bằng ảnh thật của đội ngũ khi mở bán.</span>
 </div></footer>
@@ -301,8 +283,8 @@ footer .wrap{padding-block:28px;display:grid;gap:8px}
 <nav class="tabbar" aria-label="Điều hướng nhanh">
   <a class="on" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Trang chủ</a>
   <a href="#combo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9h16l-2 11H6z"/><path d="M8 9a4 4 0 0 1 8 0"/></svg>Đi chợ</a>
-  <a href="dich-vu-tiec.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M5 20v-7h14v7M9 13V9m3 4V8m3 5V9"/></svg>Tiệc</a>
-  <a href="dich-vu-tiec.html#bao-gia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6M9 17h3"/></svg>Đơn hàng</a>
+  <a href="#dich-vu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M5 20v-7h14v7M9 13V9m3 4V8m3 5V9"/></svg>Dọn nhà</a>
+  <a href="#cartBtn" id="ordersTab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6M9 17h3"/></svg>Đơn hàng</a>
   <a href="#doi-tac"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Tài khoản</a>
 </nav>
 <div class="toast" id="toast" hidden></div>
@@ -331,7 +313,7 @@ let people=4,days=3,cart=0;
 function comboPrice(c){if(c.perPD)return c.perPD*people*days;return c.perMeal*people*(days===1?1:days===3?1:2)}
 function renderCombos(){
   $('#rail').innerHTML=combos.map(c=>{
-    const party=!c.perPD, label=party?(days===7?'2 lần tiệc':'1 lần tiệc'):(days===1?'1 bữa':days+' ngày');
+    const party=!c.perPD, label=party?(days===7?'2 lần nấu':'1 lần nấu'):(days===1?'1 bữa':days+' ngày');
     const price=c.perPD&&days===1?c.perPD*people/2.5:comboPrice(c);
     return `<article class="combo"><div class="pic ${c.bg}"><img class="photo" loading="lazy" src="anh/${comboImg[c.id]}" alt="${c.name}"></div><div class="bd">
       <h3>${c.name}</h3><span class="src">${c.src}</span><ul>${c.items(people).map(i=>`<li>${i}</li>`).join('')}</ul>
@@ -341,5 +323,6 @@ $$('[data-people]').forEach(b=>b.addEventListener('click',()=>{people=+b.dataset
 $$('[data-days]').forEach(b=>b.addEventListener('click',()=>{days=+b.dataset.days;press($$('[data-days]'),b);renderCombos()}));
 $('#rail').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;cart++;$('#cartCount').textContent=cart;toast('Đã thêm '+b.dataset.add+' vào giỏ')});
 $('#cartBtn').addEventListener('click',()=>toast(cart?`Giỏ có ${cart} combo · bản mẫu chưa có trang thanh toán`:'Giỏ đang trống'));
+$('#ordersTab').addEventListener('click',e=>{e.preventDefault();$('#cartBtn').click()});
 renderCombos();
 </script>

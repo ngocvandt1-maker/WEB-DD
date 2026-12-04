@@ -1,8 +1,10 @@
-# Chỉ đưa lên GitHub các file của trang web công khai
+# Chỉ đưa lên GitHub (WEB-DD) các file của trang chủ công khai
+# Trang tiệc dich-vu-tiec.html nằm ở repo WEB-DT
 *
 !.gitignore
 !index.html
 !trang-chu-mau.html
-!dich-vu-tiec.html
 !anh/
 !anh/*.jpg
+anh/dat-tiec.jpg
+anh/rua-chen.jpg
